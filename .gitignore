@@ -70,18 +70,14 @@ logs/
 outputs/
 output/
 
-# --- файлы >10 МБ ---
+# --- Файлы больше 50 МБ (лимит GitHub): откуда скачать — DATASETS.md ---
 /01_guardian/data/pretest.parquet
 /01_guardian/data/pretrain_part_1.parquet
 /01_guardian/data/pretrain_part_2.parquet
 /01_guardian/data/pretrain_part_3.parquet
-/01_guardian/data/sample_submit.csv
-/01_guardian/data/test.parquet
 /01_guardian/data/train_part_1.parquet
 /01_guardian/data/train_part_2.parquet
 /01_guardian/data/train_part_3.parquet
-/02_cyber_regiment/data/sample_submit.parquet
 /02_cyber_regiment/data/test_extra_features.parquet
-/02_cyber_regiment/data/test_main_features.parquet
 /02_cyber_regiment/data/train_extra_features.parquet
 /02_cyber_regiment/data/train_main_features.parquet
